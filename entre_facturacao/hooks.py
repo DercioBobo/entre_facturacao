@@ -11,6 +11,7 @@ app_include_js = [
     "/assets/entre_facturacao/js/features.js",
     "/assets/entre_facturacao/js/quick_payment_entry.js",
     "/assets/entre_facturacao/js/auto_repeat_issue_now.js",
+    "/assets/entre_facturacao/js/extrato_print_title.js",
 ]
 
 doctype_js = {
