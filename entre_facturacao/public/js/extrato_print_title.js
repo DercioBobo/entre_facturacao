@@ -5,6 +5,7 @@
 		"Extrato de Cliente",
 		"Extrato de Cliente Simplificado",
 		"Extrato Geral de Facturas",
+		"Relatório Mensal de IVA",
 	];
 	const cache = {};
 

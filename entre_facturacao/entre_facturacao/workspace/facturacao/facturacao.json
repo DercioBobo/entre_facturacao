@@ -191,7 +191,7 @@
    "hidden": 0,
    "is_query_report": 0,
    "onboard": 0,
-   "link_count": 5,
+   "link_count": 6,
    "doctype": "Workspace Link",
    "idx": 15
   },
@@ -259,9 +259,22 @@
    "dependencies": "",
    "doctype": "Workspace Link",
    "idx": 20
+  },
+  {
+   "type": "Link",
+   "label": "Relatório Mensal de IVA",
+   "link_type": "Report",
+   "link_to": "Relatório Mensal de IVA",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "link_count": 0,
+   "dependencies": "",
+   "doctype": "Workspace Link",
+   "idx": 21
   }
  ],
- "modified": "2026-11-10 15:30:00.000000",
+ "modified": "2026-11-27 12:00:00.000000",
  "modified_by": "Administrator",
  "module": "Entre Facturacao",
  "name": "Facturacao",

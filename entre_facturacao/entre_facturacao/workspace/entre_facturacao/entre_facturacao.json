@@ -107,6 +107,18 @@
    "doctype": "Workspace Link"
   },
   {
+   "type": "Link",
+   "label": "Relatório Mensal de IVA",
+   "link_type": "Report",
+   "link_to": "Relatório Mensal de IVA",
+   "is_query_report": 1,
+   "hidden": 0,
+   "onboard": 0,
+   "link_count": 0,
+   "idx": 9,
+   "doctype": "Workspace Link"
+  },
+  {
    "type": "Card Break",
    "label": "Contabilidade",
    "is_query_report": 0,
@@ -114,7 +126,7 @@
    "onboard": 0,
    "link_count": 0,
    "doctype": "Workspace Link",
-   "idx": 9
+   "idx": 10
   },
   {
    "type": "Link",
@@ -126,7 +138,7 @@
    "onboard": 0,
    "link_count": 0,
    "doctype": "Workspace Link",
-   "idx": 10
+   "idx": 11
   },
   {
    "type": "Link",
@@ -138,7 +150,7 @@
    "onboard": 0,
    "link_count": 0,
    "doctype": "Workspace Link",
-   "idx": 11
+   "idx": 12
   },
   {
    "type": "Link",
@@ -150,7 +162,7 @@
    "onboard": 0,
    "link_count": 0,
    "doctype": "Workspace Link",
-   "idx": 12
+   "idx": 13
   },
   {
    "type": "Link",
@@ -162,7 +174,7 @@
    "onboard": 0,
    "link_count": 0,
    "doctype": "Workspace Link",
-   "idx": 13
+   "idx": 14
   },
   {
    "type": "Link",
@@ -174,7 +186,7 @@
    "onboard": 0,
    "link_count": 0,
    "doctype": "Workspace Link",
-   "idx": 14
+   "idx": 15
   },
   {
    "type": "Card Break",
@@ -183,7 +195,7 @@
    "is_query_report": 0,
    "onboard": 0,
    "link_count": 0,
-   "idx": 15,
+   "idx": 16,
    "doctype": "Workspace Link"
   },
   {
@@ -195,7 +207,7 @@
    "is_query_report": 0,
    "onboard": 0,
    "link_count": 0,
-   "idx": 16,
+   "idx": 17,
    "doctype": "Workspace Link"
   },
   {
@@ -207,11 +219,11 @@
    "is_query_report": 0,
    "onboard": 0,
    "link_count": 0,
-   "idx": 17,
+   "idx": 18,
    "doctype": "Workspace Link"
   }
  ],
- "modified": "2026-10-21 12:00:00.000000",
+ "modified": "2026-11-27 12:00:00.000000",
  "modified_by": "Administrator",
  "module": "Entre Facturacao",
  "name": "Entre Facturacao",
