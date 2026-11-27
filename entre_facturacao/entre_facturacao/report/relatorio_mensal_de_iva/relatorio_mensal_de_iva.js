@@ -26,7 +26,7 @@
 		});
 	}
 
-	frappe.query_reports["Relatório Mensal de IVA"] = {
+	frappe.query_reports["Relatorio Mensal de IVA"] = {
 		filters: [
 			{
 				fieldname: "empresa",

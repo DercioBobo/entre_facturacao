@@ -1,4 +1,4 @@
-"""Relatório Mensal de IVA: as facturas submetidas que têm IVA, uma linha por
+"""Relatorio Mensal de IVA: as facturas submetidas que têm IVA, uma linha por
 factura com o cliente, valor líquido, IVA e total. Por omissão mostra o mês
 anterior. Rascunhos, facturas canceladas e notas de crédito ficam de fora."""
 
